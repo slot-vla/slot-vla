@@ -1,0 +1,97 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build / Packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Virtual Environments
+# =========================
+.env
+.venv
+venv/
+env/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+runs/
+
+# =========================
+# PyTorch / Training
+# =========================
+checkpoints/
+ckpts/
+adapters/
+wandb/
+tensorboard/
+events.out.tfevents*
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# =========================
+# Dataset Cache
+# =========================
+.cache/
+cache/
+hf_cache/
+huggingface/
+datasets/
+downloads/
+
+# HuggingFace
+~/.cache/huggingface/
+transformers_cache/
+
+# Torch
+~/.cache/torch/
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+*.tmp
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Generated Visualizations
+# =========================
+_segmentation_outputs/
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.old
